@@ -18,8 +18,8 @@ MiniDev keeps a small amount of information on your PC so it can work. It never 
 
 | What | Why | Where | How to remove it |
 | --- | --- | --- | --- |
-| Up to 10 recently opened file paths | The Home screen and sidebar lists | The app's data folder (`%APPDATA%\dev.moubelkacem.markdownviewer`) | Home → **Clear list**, or remove entries one by one |
-| Display settings (theme, text size, sidebar, preferences) | To remember your choices | The app's WebView2 data folder (`%LOCALAPPDATA%\dev.moubelkacem.markdownviewer`) | Change them in Settings |
+| Up to 10 recently opened file paths | The Home screen and sidebar lists | The app's data folder (`%APPDATA%\dev.moubelkacem.minidev`) | Home → **Clear list**, or remove entries one by one |
+| Display settings (theme, text size, sidebar, preferences) | To remember your choices | The app's WebView2 data folder (`%LOCALAPPDATA%\dev.moubelkacem.minidev`) | Change them in Settings |
 
 Both folders are deleted when you uninstall the Microsoft Store version. For the downloadable installer, tick **Delete the application data** in the uninstaller to remove them.
 
